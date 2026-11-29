@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://nguyenthetrung12031996-cmd.github.io/nguyenthetrung.github.io/sitemap.xml
