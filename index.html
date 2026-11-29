@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Atelier Nội Thất — Kiến tạo Không gian & Giải pháp Thiết Kế Nội Thất Đẳng cấp</title>
+  <meta name="description" content="Atelier Nội Thất đồng hành cùng bạn từ bản vẽ ý tưởng đến hoàn thiện thực tế — tối ưu thẩm mỹ, công năng và ngân sách minh bạch." />
+  <link rel="canonical" href="https://nguyenthetrung12031996-cmd.github.io/nguyenthetrung.github.io/" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet" />
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "name": "Atelier Nội Thất", "url": "https://nguyenthetrung12031996-cmd.github.io/nguyenthetrung.github.io", "description": "Kiến tạo Không gian & Giải pháp Thiết Kế Nội Thất Đẳng cấp"}, {"@type": "WebSite", "name": "Atelier Nội Thất", "url": "https://nguyenthetrung12031996-cmd.github.io/nguyenthetrung.github.io", "inLanguage": "vi"}]}</script>
+  <style>
+    :root {
+      --bg: #FAF8F5; --surface: #FFFFFF; --surface-alt: #F2EDE4;
+      --text: #1C1917; --muted: #57534E; --border: #E7E0D3;
+      --primary: #B89356; --primary-text: #FFFFFF; --accent: #292524;
+      --font-display: 'Playfair Display', Georgia, serif; --font-body: 'Be Vietnam Pro', system-ui, sans-serif;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body { font-family: var(--font-body); background: var(--bg); color: var(--text); line-height: 1.68; -webkit-font-smoothing: antialiased; }
+    .container { max-width: 1180px; margin: 0 auto; padding: 0 24px; }
+    header { position: sticky; top: 0; z-index: 50; background: color-mix(in srgb, var(--bg) 88%, transparent); backdrop-filter: blur(14px); border-bottom: 1px solid var(--border); }
+    .nav-bar { display: flex; align-items: center; justify-content: space-between; height: 76px; gap: 20px; }
+    .brand { font-family: var(--font-display); font-size: 1.35rem; font-weight: 800; color: var(--text); text-decoration: none; letter-spacing: -0.02em; display: flex; align-items: center; gap: 10px; }
+    .brand-mark { width: 12px; height: 12px; border-radius: 3px; background: var(--primary); transform: rotate(45deg); }
+    nav { display: flex; align-items: center; gap: 24px; }
+    .nav-link { color: var(--muted); text-decoration: none; font-size: .92rem; font-weight: 500; transition: color .2s; }
+    .nav-link:hover { color: var(--text); }
+    .nav-cta { background: var(--primary); color: var(--primary-text); padding: 10px 20px; border-radius: 999px; font-size: .88rem; font-weight: 600; text-decoration: none; transition: opacity .2s; }
+    .nav-cta:hover { opacity: .9; }
+
+    /* Hero */
+    .hero { padding: 64px 0 84px; }
+    .hero-grid { display: grid; grid-template-columns: 1.05fr 0.95fr; gap: 48px; align-items: center; }
+    .eyebrow { display: inline-flex; align-items: center; gap: 8px; padding: 6px 14px; border-radius: 999px; background: var(--surface-alt); border: 1px solid var(--border); color: var(--primary); font-size: .8rem; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; margin-bottom: 20px; }
+    .hero h1 { font-family: var(--font-display); font-size: clamp(2.2rem, 4.2vw, 3.5rem); line-height: 1.14; font-weight: 800; letter-spacing: -0.02em; margin-bottom: 20px; }
+    .hero p { color: var(--muted); font-size: 1.06rem; max-width: 560px; margin-bottom: 30px; }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 14px; }
+    .btn-primary { background: var(--primary); color: var(--primary-text); padding: 14px 28px; border-radius: 12px; font-weight: 700; font-size: .95rem; text-decoration: none; display: inline-block; }
+    .btn-outline { border: 1px solid var(--border); background: var(--surface); color: var(--text); padding: 14px 26px; border-radius: 12px; font-weight: 600; font-size: .95rem; text-decoration: none; display: inline-block; }
+    .hero-stats { display: flex; gap: 32px; margin-top: 36px; padding-top: 24px; border-top: 1px solid var(--border); }
+    .stat strong { display: block; font-size: 1.5rem; font-weight: 800; color: var(--text); }
+    .stat span { font-size: .82rem; color: var(--muted); }
+    .hero-media { position: relative; border-radius: 24px; overflow: hidden; box-shadow: 0 24px 60px rgba(0,0,0,.14); aspect-ratio: 4/4.6; }
+    .hero-media img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .hero-float { position: absolute; left: 20px; right: 20px; bottom: 20px; background: rgba(15,23,42,.82); backdrop-filter: blur(10px); color: #fff; padding: 16px 20px; border-radius: 16px; display: flex; justify-content: space-between; align-items: center; }
+    .hero-float span { font-size: .82rem; color: #cbd5e1; }
+
+    /* Sections */
+    section { padding: 76px 0; }
+    .alt-bg { background: var(--surface-alt); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
+    .sec-head { display: flex; justify-content: space-between; align-items: flex-end; gap: 20px; margin-bottom: 36px; flex-wrap: wrap; }
+    .sec-title { font-family: var(--font-display); font-size: clamp(1.75rem, 3vw, 2.35rem); font-weight: 800; letter-spacing: -0.02em; }
+    .sec-sub { color: var(--muted); max-width: 560px; font-size: .96rem; margin-top: 8px; }
+
+    /* Gallery */
+    .gallery-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 22px; }
+    .gallery-card { background: var(--surface); border: 1px solid var(--border); border-radius: 18px; overflow: hidden; transition: transform .25s; }
+    .gallery-card:hover { transform: translateY(-4px); }
+    .gallery-img-wrap { aspect-ratio: 4/3; overflow: hidden; }
+    .gallery-img-wrap img { width: 100%; height: 100%; object-fit: cover; transition: transform .4s; }
+    .gallery-card:hover img { transform: scale(1.04); }
+    .gallery-caption { padding: 18px; }
+    .gallery-caption h4 { font-size: 1.02rem; font-weight: 700; margin-bottom: 4px; }
+    .gallery-caption span { font-size: .84rem; color: var(--muted); }
+
+    /* Features / Process */
+    .grid-4 { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 22px; }
+    .feature-card, .silo-card, .quote-card { background: var(--surface); border: 1px solid var(--border); border-radius: 18px; padding: 26px; }
+    .step-num { font-family: var(--font-display); font-size: 1.6rem; font-weight: 800; color: var(--primary); margin-bottom: 12px; }
+    .feature-card h3, .silo-card h4 { font-size: 1.08rem; font-weight: 700; margin-bottom: 8px; }
+    .feature-card p, .silo-card p { color: var(--muted); font-size: .92rem; }
+    .silo-tag { display: inline-block; font-size: .72rem; font-weight: 700; text-transform: uppercase; letter-spacing: .05em; color: var(--primary); margin-bottom: 8px; }
+
+    /* Posts */
+    .posts-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(310px, 1fr)); gap: 24px; }
+    .post-card { background: var(--surface); border: 1px solid var(--border); border-radius: 18px; overflow: hidden; display: flex; flex-direction: column; }
+    .post-thumb { display: block; aspect-ratio: 16/10; overflow: hidden; }
+    .post-thumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .post-body { padding: 22px; flex: 1; display: flex; flex-direction: column; }
+    .post-meta { display: flex; justify-content: space-between; align-items: center; font-size: .78rem; color: var(--muted); margin-bottom: 10px; }
+    .post-badge { background: var(--surface-alt); color: var(--primary); font-weight: 700; padding: 3px 10px; border-radius: 999px; }
+    .post-body h3 { font-size: 1.12rem; line-height: 1.38; margin-bottom: 10px; }
+    .post-body h3 a { color: var(--text); text-decoration: none; }
+    .post-body h3 a:hover { color: var(--primary); }
+    .post-body p { color: var(--muted); font-size: .9rem; margin-bottom: 16px; flex: 1; }
+    .read-more { color: var(--primary); font-weight: 700; font-size: .88rem; text-decoration: none; }
+
+    /* Quotes & FAQ */
+    .grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 22px; }
+    .stars { color: #f59e0b; letter-spacing: 2px; margin-bottom: 12px; }
+    .quote-text { font-size: .95rem; color: var(--text); margin-bottom: 16px; }
+    .quote-author strong { display: block; font-size: .92rem; }
+    .quote-author span { font-size: .82rem; color: var(--muted); }
+    .faq-item { background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 18px 22px; margin-bottom: 12px; }
+    .faq-item summary { font-weight: 700; cursor: pointer; font-size: .98rem; }
+    .faq-item p { color: var(--muted); margin-top: 10px; font-size: .93rem; }
+
+    /* CTA Banner */
+    .cta-box { background: var(--accent); color: #fff; border-radius: 24px; padding: 52px 36px; text-align: center; }
+    .cta-box h2 { font-family: var(--font-display); font-size: clamp(1.7rem, 3vw, 2.4rem); margin-bottom: 12px; }
+    .cta-box p { color: rgba(255,255,255,.8); max-width: 560px; margin: 0 auto 24px; }
+    footer { border-top: 1px solid var(--border); padding: 40px 0; color: var(--muted); font-size: .88rem; }
+    .footer-row { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 16px; }
+    .footer-links { display: flex; gap: 18px; }
+    .footer-links a { color: var(--muted); text-decoration: none; }
+
+    @media (max-width: 860px) {
+      .hero-grid { grid-template-columns: 1fr; }
+      nav { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav-bar">
+      <a class="brand" href="./"><span class="brand-mark"></span>Atelier Nội Thất</a>
+      <nav><a href="#silo-xu-huong-thiet-ke-noi-that-2026" class="nav-link">Xu hướng thiết kế nội thất 2026</a><a href="#silo-bao-gia-thiet-ke-noi-that-tron-goi" class="nav-link">Báo giá thiết kế nội thất trọn gói</a><a href="#silo-kinh-nghiem-chon-don-vi-thiet-ke-noi-that" class="nav-link">Kinh nghiệm chọn đơn vị thiết kế nội thất</a><a href="#silo-phong-cach-hien-dai-toi-gian" class="nav-link">Phong cách Hiện đại & Tối giản</a></nav>
+      <a href="#contact" class="nav-cta">Nhận tư vấn</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow">Chuyên gia thiết kế nội thất</span>
+          <h1>Kiến tạo Không gian & Giải pháp Thiết Kế Nội Thất Đẳng cấp</h1>
+          <p>Atelier Nội Thất đồng hành cùng bạn từ bản vẽ ý tưởng đến hoàn thiện thực tế — tối ưu thẩm mỹ, công năng và ngân sách minh bạch.</p>
+          <div class="hero-actions">
+            <a href="#portfolio" class="btn-primary">Xem dự án & giải pháp</a>
+            <a href="#articles" class="btn-outline">Cẩm nang kiến thức</a>
+          </div>
+          <div class="hero-stats">
+            <div class="stat"><strong>250+</strong><span>Dự án hoàn thiện</span></div>
+            <div class="stat"><strong>98%</strong><span>Khách hàng hài lòng</span></div>
+            <div class="stat"><strong>10+ năm</strong><span>Kinh nghiệm thực chiến</span></div>
+          </div>
+        </div>
+        <div class="hero-media">
+          <img src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=1800&q=85" alt="Atelier Nội Thất - thiết kế nội thất" />
+          <div class="hero-float">
+            <div><strong>Atelier Nội Thất</strong><br /><span>Chuẩn mực thẩm mỹ & tối ưu công năng</span></div>
+            <strong>★ 4.9/5</strong>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="portfolio" class="alt-bg">
+      <div class="container">
+        <div class="sec-head">
+          <div>
+            <h2 class="sec-title">Dự án & Không gian Tiêu biểu</h2>
+            <p class="sec-sub">Mỗi công trình và giải pháp đều được cá nhân hóa theo phong cách, ngân sách và tiêu chuẩn khắt khe nhất.</p>
+          </div>
+        </div>
+        <div class="gallery-grid"><div class="gallery-card">
+          <div class="gallery-img-wrap">
+            <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=900&q=80" alt="Phòng khách Modern Luxury - Atelier Nội Thất" loading="lazy" />
+          </div>
+          <div class="gallery-caption">
+            <h4>Phòng khách Modern Luxury</h4>
+            <span>Biệt thự Vinhomes • 240m²</span>
+          </div>
+        </div><div class="gallery-card">
+          <div class="gallery-img-wrap">
+            <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=80" alt="Không gian Bếp & Dining Indochine - Atelier Nội Thất" loading="lazy" />
+          </div>
+          <div class="gallery-caption">
+            <h4>Không gian Bếp & Dining Indochine</h4>
+            <span>Penthouse Thủ Thiêm • 185m²</span>
+          </div>
+        </div><div class="gallery-card">
+          <div class="gallery-img-wrap">
+            <img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=900&q=80" alt="Phòng ngủ Master Japandi - Atelier Nội Thất" loading="lazy" />
+          </div>
+          <div class="gallery-caption">
+            <h4>Phòng ngủ Master Japandi</h4>
+            <span>Chung cư cao cấp • 125m²</span>
+          </div>
+        </div><div class="gallery-card">
+          <div class="gallery-img-wrap">
+            <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=900&q=80" alt="Kiến trúc mở & Ánh sáng tự nhiên - Atelier Nội Thất" loading="lazy" />
+          </div>
+          <div class="gallery-caption">
+            <h4>Kiến trúc mở & Ánh sáng tự nhiên</h4>
+            <span>Nhà phố hiện đại • 310m²</span>
+          </div>
+        </div></div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <div class="sec-head">
+          <div>
+            <h2 class="sec-title">Quy trình Làm việc Minh bạch</h2>
+            <p class="sec-sub">4 bước chuẩn hóa từ khảo sát, thiết kế ý tưởng cho tới bàn giao hoàn thiện.</p>
+          </div>
+        </div>
+        <div class="grid-4"><div class="feature-card">
+          <div class="step-num">01</div>
+          <h3>Khảo sát & Tư vấn 1:1</h3>
+          <p>Đo đạc hiện trạng, lắng nghe nhu cầu sử dụng và ngân sách dự kiến.</p>
+        </div><div class="feature-card">
+          <div class="step-num">02</div>
+          <h3>Thiết kế 3D cá nhân hóa</h3>
+          <p>Trực quan hóa từng góc không gian, vật liệu và ánh sáng trước khi thi công.</p>
+        </div><div class="feature-card">
+          <div class="step-num">03</div>
+          <h3>Dự toán minh bạch 100%</h3>
+          <p>Bóc tách chi tiết từng hạng mục, cam kết không phát sinh chi phí ẩn.</p>
+        </div><div class="feature-card">
+          <div class="step-num">04</div>
+          <h3>Thi công & Bảo hành dài hạn</h3>
+          <p>Giám sát kỹ thuật chặt chẽ, bàn giao đúng tiến độ và bảo hành tận tâm.</p>
+        </div></div>
+      </div>
+    </section>
+
+    <section id="articles" class="alt-bg">
+      <div class="container">
+        <div class="sec-head">
+          <div>
+            <h2 class="sec-title">Cẩm nang & Kinh nghiệm thiết kế nội thất</h2>
+            <p class="sec-sub">Kiến thức chuyên sâu được cập nhật liên tục giúp bạn đưa ra quyết định chính xác.</p>
+          </div>
+        </div>
+        <div class="posts-grid"><article class="post-card">
+              <a href="posts/thiet-ke-noi-that-huong-dan-chi-tiet-kinh-nghiem-thuc-te-2026/" class="post-thumb">
+                <img src="https://picsum.photos/seed/thiet-ke-noi-that/1200/630" alt="Hình ảnh minh họa thiết kế nội thất" loading="lazy" />
+              </a>
+              <div class="post-body">
+                <div class="post-meta">
+                  <span class="post-badge">Kiến thức chuyên sâu</span>
+                  <span>830 từ</span>
+                </div>
+                <h3><a href="posts/thiet-ke-noi-that-huong-dan-chi-tiet-kinh-nghiem-thuc-te-2026/">Thiết kế nội thất: Hướng dẫn chi tiết & kinh nghiệm thực tế 2026</a></h3>
+                <p>Tìm hiểu chi tiết về thiết kế nội thất: khái niệm, lợi ích, quy trình triển khai từng bước và những lưu ý quan trọng giúp bạn tối ưu hiệu quả ngay hôm nay.</p>
+                <a href="posts/thiet-ke-noi-that-huong-dan-chi-tiet-kinh-nghiem-thuc-te-2026/" class="read-more">Đọc chi tiết →</a>
+              </div>
+            </article></div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <div class="sec-head">
+          <div>
+            <h2 class="sec-title">Chuyên mục Chuyên sâu</h2>
+            <p class="sec-sub">Hệ thống chủ đề được tổ chức bài bản theo cấu trúc SEO Silo.</p>
+          </div>
+        </div>
+        <div class="grid-3"><div class="silo-card" id="silo-xu-huong-thiet-ke-noi-that-2026">
+          <span class="silo-tag">Chuyên mục SEO</span>
+          <h4>Xu hướng thiết kế nội thất 2026</h4>
+          <p>Tuyển tập hướng dẫn chuyên sâu, tiêu chuẩn kỹ thuật và xu hướng mới nhất về xu hướng thiết kế nội thất 2026.</p>
+        </div><div class="silo-card" id="silo-bao-gia-thiet-ke-noi-that-tron-goi">
+          <span class="silo-tag">Chuyên mục SEO</span>
+          <h4>Báo giá thiết kế nội thất trọn gói</h4>
+          <p>Tuyển tập hướng dẫn chuyên sâu, tiêu chuẩn kỹ thuật và xu hướng mới nhất về báo giá thiết kế nội thất trọn gói.</p>
+        </div><div class="silo-card" id="silo-kinh-nghiem-chon-don-vi-thiet-ke-noi-that">
+          <span class="silo-tag">Chuyên mục SEO</span>
+          <h4>Kinh nghiệm chọn đơn vị thiết kế nội thất</h4>
+          <p>Tuyển tập hướng dẫn chuyên sâu, tiêu chuẩn kỹ thuật và xu hướng mới nhất về kinh nghiệm chọn đơn vị thiết kế nội thất.</p>
+        </div><div class="silo-card" id="silo-phong-cach-hien-dai-toi-gian">
+          <span class="silo-tag">Chuyên mục SEO</span>
+          <h4>Phong cách Hiện đại & Tối giản</h4>
+          <p>Tuyển tập hướng dẫn chuyên sâu, tiêu chuẩn kỹ thuật và xu hướng mới nhất về phong cách hiện đại & tối giản.</p>
+        </div><div class="silo-card" id="silo-du-an-thuc-te-da-ban-giao">
+          <span class="silo-tag">Chuyên mục SEO</span>
+          <h4>Dự án thực tế đã bàn giao</h4>
+          <p>Tuyển tập hướng dẫn chuyên sâu, tiêu chuẩn kỹ thuật và xu hướng mới nhất về dự án thực tế đã bàn giao.</p>
+        </div><div class="silo-card" id="silo-vat-lieu-giai-phap-toi-uu">
+          <span class="silo-tag">Chuyên mục SEO</span>
+          <h4>Vật liệu & Giải pháp tối ưu</h4>
+          <p>Tuyển tập hướng dẫn chuyên sâu, tiêu chuẩn kỹ thuật và xu hướng mới nhất về vật liệu & giải pháp tối ưu.</p>
+        </div></div>
+      </div>
+    </section>
+
+    <section class="alt-bg">
+      <div class="container">
+        <div class="sec-head">
+          <div>
+            <h2 class="sec-title">Khách hàng nói về Atelier Nội Thất</h2>
+          </div>
+        </div>
+        <div class="grid-3"><div class="quote-card">
+          <div class="stars">★★★★★</div>
+          <p class="quote-text">“Đội ngũ Atelier Nội Thất làm việc cực kỳ chỉn chu, bản thiết kế 3D sát thực tế tới 98% và bàn giao đúng hẹn.”</p>
+          <div class="quote-author"><strong>Anh Minh Quân</strong><span>Chủ căn hộ Thủ Thiêm</span></div>
+        </div><div class="quote-card">
+          <div class="stars">★★★★★</div>
+          <p class="quote-text">“Chi phí minh bạch ngay từ đầu, tư vấn vật liệu rất có tâm giúp gia đình tôi tiết kiệm gần 15% ngân sách.”</p>
+          <div class="quote-author"><strong>Chị Thảo Vy</strong><span>Khách hàng Biệt thự</span></div>
+        </div><div class="quote-card">
+          <div class="stars">★★★★★</div>
+          <p class="quote-text">“Không gian sau khi hoàn thiện vượt xa kỳ vọng, tối ưu ánh sáng tự nhiên và rất tiện nghi khi sinh hoạt.”</p>
+          <div class="quote-author"><strong>Anh Đức Huy</strong><span>Giám đốc Doanh nghiệp</span></div>
+        </div></div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <div class="sec-head">
+          <div>
+            <h2 class="sec-title">Câu hỏi Thường gặp</h2>
+          </div>
+        </div>
+        <details class="faq-item">
+          <summary>Chi phí thiết kế nội thất tại Atelier Nội Thất được tính như thế nào?</summary>
+          <p>Chi phí được bóc tách minh bạch theo diện tích, phong cách và hạng mục vật liệu bạn chọn, không phát sinh ngoài hợp đồng.</p>
+        </details><details class="faq-item">
+          <summary>Thời gian hoàn thiện một dự án mất bao lâu?</summary>
+          <p>Trung bình từ 10–15 ngày cho giai đoạn thiết kế và 30–45 ngày cho thi công hoàn thiện tùy quy mô.</p>
+        </details><details class="faq-item">
+          <summary>Tôi có thể chỉnh sửa phương án trước khi chốt không?</summary>
+          <p>Hoàn toàn được. Bạn được góp ý và tinh chỉnh bản vẽ cho đến khi ưng ý nhất.</p>
+        </details><details class="faq-item">
+          <summary>Chính sách bảo hành sau bàn giao ra sao?</summary>
+          <p>Mọi hạng mục đều được bảo hành từ 24–60 tháng và hỗ trợ bảo trì định kỳ.</p>
+        </details>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="container">
+        <div class="cta-box">
+          <h2>Sẵn sàng bắt đầu dự án thiết kế nội thất của bạn?</h2>
+          <p>Liên hệ ngay với đội ngũ chuyên gia tại Atelier Nội Thất để nhận tư vấn miễn phí và phương án tối ưu chi phí.</p>
+          <a href="lien-he/" class="btn-primary">Đặt lịch tư vấn miễn phí</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-row">
+      <div>© 2026 Atelier Nội Thất • https://nguyenthetrung12031996-cmd.github.io/nguyenthetrung.github.io</div>
+      <div class="footer-links">
+        <a href="gioi-thieu/">Giới thiệu</a>
+        <a href="lien-he/">Liên hệ</a>
+        <a href="chinh-sach-bao-mat/">Chính sách bảo mật</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
